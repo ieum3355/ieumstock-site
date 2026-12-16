@@ -1,7 +1,7 @@
 {
   "generation_info": {
     "engine": "Brain-Off Engine 1.0",
-    "timestamp": "2026-12-16 11:42:16",
+    "timestamp": "2026-12-16 13:58:11",
     "date": "2026-12-16",
     "market_condition": "Checking Brain-Off Breakout Signals",
     "status_msg": "브레인 오프 엔진 작동 중. 현재 20개 타점 유효."
@@ -9,13 +9,13 @@
   "market_summary": [
     {
       "name": "코스피 (KOSPI)",
-      "value": "5,007.72",
-      "rate": "-0.05%"
+      "value": "5,052.79",
+      "rate": "+0.85%"
     },
     {
       "name": "코스닥 (KOSDAQ)",
-      "value": "732.31",
-      "rate": "-1.11%"
+      "value": "733.89",
+      "rate": "-0.90%"
     }
   ],
   "recommendations": [
